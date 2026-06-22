@@ -1,0 +1,87 @@
+body{
+    background-color: hsl(270, 20%, 96%);
+}
+img{
+    width: 50px;
+}
+.purple{
+    background-color: hsl(276, 55%, 52%);
+    width: 250px;
+    height: 500px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-bottom-left-radius: 150px;
+    border-bottom-right-radius: 150px;
+}
+.container{
+    display: flex;
+}
+.container2{
+    position: relative;
+    left: 200px;
+    background-color: rgb(241, 241, 241);
+    border-radius: 30px;
+    width: 300px;
+    height: 500px;
+    border: 10px solid white;
+}
+.container3{
+    position: relative;
+    left: 300px;
+    top: 100px;
+}
+.profile{
+    background-color: hsl(276, 55%, 52%);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    gap: 10px;
+    color: white;
+    padding: 10px;
+    align-items: center;
+}
+.profile img{
+width: 30px;
+height: 30px;
+border-radius: 50%;
+}
+.message1{
+color: hsl(276, 55%, 52%) ;
+background-color: hsl(206, 6%, 79%);
+width: 200px;
+height: auto;
+border-radius: 20px;
+gap: 10px;
+display: flex;
+align-items: center;
+}
+.message2{
+    display: flex;
+    justify-content: flex-end;
+    color: hsl(200, 3%, 56%);
+    background-color: white;
+    width: 150px;
+    margin-left: 140px;
+    height: auto;
+    gap: 10px;
+}
+.dogs{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.dogs img{
+    border-radius: 10px;
+}
+input{
+    width: 90%;
+   margin-left: 10px;
+   height: 35px;
+   border: none;
+   border-radius: 10px;
+   margin-top: 5px;
+}
+.container3 p{
+    color: hsl(0, 1%, 58%);
+}
